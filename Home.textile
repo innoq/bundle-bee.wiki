@@ -15,9 +15,9 @@ h2. Tutorials
 
 h2. Concept
 
-[[BundleÜbersicht|Bundle Overview]]
+[[Bundle Overview|BundleOverview]]
 [[Security]]
-[[DispatchStrategies]]
+[[Dispatch Strategies | DispatchStrategies]]
 [[Examples]]
 
 h2. Development
