@@ -6,7 +6,7 @@ In order to demo distributed computation in a appealing way, we have a graphical
 
 The demo client is started from the OSGi console using the command @bbfractalui@. The client allows to set the number of chunks that are calculated in parallel.
 
-!fractalscreenshot.png!
+!images/fractalscreenshot.png!
 
 The bundle contains the calculating core as an OSGi service as well as the client application (which can run standalone without the OSGi framework BTW).
 
