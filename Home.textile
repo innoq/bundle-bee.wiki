@@ -9,7 +9,7 @@ h2. Releases
 
 h2. Releasecandidate
 
-Bundle Bee 0.5.4 (RC) ([[ReleaseNotes_0_5_4|Release Notes]])  
+Bundle Bee 0.5.4 (RC) [[Release Notes | ReleaseNotes_0_5_4]]
 
 h2. Tutorials
 
@@ -41,7 +41,7 @@ h2. Usage
 
 h2. Organization
 
-[[BundleBeeReleases|Bundle-Bee releases]]
+[[Bundle-Bee releases|BundleBeeReleases]]
 [[Baselines]]
 [[BundleBeeFunNArt]]
 [[Scripte]]
