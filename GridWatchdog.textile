@@ -1,0 +1,7 @@
+h1. Grid Watchdog
+
+The watchdog is a bundle that simply pushes data about the node it is installed on to the [[GridRegistry|registry]].
+
+Currently, that's only free/max memory.
+
+The information is pushed periodically, if it has actually changed _enough_.

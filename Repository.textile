@@ -1,0 +1,19 @@
+h1. Repository
+
+
+h2. Checkout the Sources
+
+You can checkout the latest source from:
+ https://dev.innoq.com/svn/bundle-bee/trunk
+
+You need to register with 
+
+ username:  bundle-bee
+ password:  bundlebee
+
+There is also a tags URL:
+ https://dev.innoq.com/svn/bundle-bee/tags
+
+h2. Building the Binaries
+
+You can either [[Build with Maven]] or [[Build with Ant]]

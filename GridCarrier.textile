@@ -1,0 +1,9 @@
+h1. Grid Carrier
+
+The carrier has the responsibility to download bundles from other nodes/[[GridRepository|repositories]], and deploy them to the local OSGi framework instance. This task is usually requested by the [[GridManager|manager]].
+
+To fulfill this duty, the carrier first has to look up available [[GridRepository|repositories]] using the [[GridRegistry|registry]]. Once repositories are known, the carrier can take advantage of an existing [[OBR]] implementation, search for the required bundles and their dependencies and deploy them to the local OSGi framework. Additionally all bundles are also installed in the local [[GridRepository]].
+
+The OBR implementation we are using as of now is the Felix Bundle Repository ("bundle URL":http://repo1.maven.org/maven2/org/apache/felix/org.apache.felix.bundlerepository/1.2.1/org.apache.felix.bundlerepository-1.2.1.jar), which needs to be installed to fulfill carrier dependencies.
+
+It is important, that the [[GridRepository|repository]] serves a @repository.xml@ file that is compatible with the OBR implementation used by the carrier - we use "BIndex":http://www.osgi.org/Repository/BIndex to generate @repository.xml@.

@@ -1,0 +1,16 @@
+h1. Examples
+
+h2. "Mandelbrot sets":http://en.wikipedia.org/wiki/Mandelbrot_set
+
+In order to demo distributed computation in a appealing way, we have a graphical calculator for the famous Mandelbrot set. The topic was chosen bc. Mandelbrot sets are computationally intensive and can be done in parallel easily.
+
+The demo client is started from the OSGi console using the command @bbfractalui@. The client allows to set the number of chunks that are calculated in parallel.
+
+!fractalscreenshot.png!
+
+The bundle contains the calculating core as an OSGi service as well as the client application (which can run standalone without the OSGi framework BTW).
+
+Parallelism is achieved by the client by splitting the area to be calculated into chunks that are computed in a own thread each. The number of threads can be adjusted in the UI. Using just a single thread does not make much sense when talking about distribution. 64 does make sense. For total distribution, the number of threads should be in the same magnitude as the number available nodes.
+
+Have fun zooming into the mysteries of mathematics!
+

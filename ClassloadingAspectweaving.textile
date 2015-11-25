@@ -1,0 +1,27 @@
+h1. Classloading/Aspectweaving
+
+In order to divert calls to service interfaces to a remote instance of that same service, we have to weave aspects into the existing service implementation. The actual weaving is done at classloading time using "javassist":http://www.csg.is.titech.ac.jp/~chiba/javassist/ .
+
+Since bundle classes aren't usually loaded by the system classloader, we have to somehow manipulate the used bundle classloader. In Eclipse Equinox this can be achieved by implementing a "Class Loading Adaptor Hook":http://wiki.eclipse.org/index.php/Adaptor_Hooks#Class_Loading_Hook as a framework extension fragment bundle (also see OSGi Core Specification chapter 3.15 "Extension Bundles").
+
+There are unfortunately a bunch of inconveniences connected to the framework extensions mechanism.
+Most notably:
+
+* launcher bundle has to be used - can't just start OSGi bundle directly
+* launcher bundle has to be in a folder called @plugins@ "(bug 186151)":https://bugs.eclipse.org/bugs/show_bug.cgi?id=186151
+* the framework extension bundle has to be in a file called "symbolicname"_"version".jar, which needs to be in the same directory as the OSGi bundle "(bug 206611)":https://bugs.eclipse.org/bugs/show_bug.cgi?id=206611
+
+See also [[Deployment to Equinox]]
+
+Due the use of the "Equinox class loading hook":http://wiki.eclipse.org/index.php/Adaptor_Hooks#Built-in_Hook_Configurators we are currently laid down in the use of the equinox framework. 
+There are some links to help use determining a method to use our classloading aproach and be also osgi-spec compatbile.
+
+* http://www.osgi.org/blog/2008/08/classy-solutions-to-tricky-proxies.html
+* "Class Loading and Types in Java-ClassCastExceptions Im Not Your Type":http://labs.jboss.com/jbossas/docs/Server_Configuration_Guide/beta422/html/Class_Loading_and_Types_in_Java-ClassCastExceptions___Im_Not_Your_Type.html
+* "Classloading and Type Visibility in OSGi":http://www.google.de/url?sa=t&source=web&ct=res&cd=54&url=http%3A%2F%2Fwww.martinlippert.org%2Fevents%2FJAX2008-ClassloadingTypeVisibilityOSGi.pdf&ei=_02uStSbDaGNjAexzPz7Bw&rct=j&q=osgi+url-classloader+byte+code&usg=AFQjCNFoUG4TVE1qM-QrI55ftWzsv18JnA&sig2=DECWUCG2RnBGnS4KKdQRMw
+* "Introduction to the OSGi Service Platform":http://www.google.de/url?sa=t&source=web&ct=res&cd=61&url=http%3A%2F%2Fwww.jteam.nl%2Fspecials%2Ftechtalks%2F010%2Fattachment%2FGX-OSGi-presentation.pdf&ei=Wk6uStyeJtihjAeFjKzZBw&rct=j&q=osgi+url-classloader+byte+code&usg=AFQjCNHLYEchKoB01MA_3Zo9kLQ_3rAEWg&sig2=0JTOSwpplNBbtVI2yczl3g
+* "Wie gelange ich zur Laufzeit an den Bytecode bereits geladener Klassen":http://lobmenschen.de/index.php/OSGi_AOP#Wie_gelange_ich_zur_Laufzeit_an_den_Bytecode_bereits_geladener_Klassen.3F
+* http://blog.springsource.com/2009/01/19/exposing-the-boot-classpath-in-osgi/
+* http://stackoverflow.com/questions/563305/is-it-possible-to-do-bytecode-manipulation-when-using-osgi
+* http://codescale.wordpress.com/2009/05/22/basics-about-osgi-classloading/
+* "OSGI spec r4v41":http://www.osgi.org/javadoc/r4v42/

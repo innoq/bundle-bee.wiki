@@ -1,0 +1,36 @@
+h1. ReleaseNotes 0.5.3
+
+
+
+"Downloads of this Release":http://bundle-bee.org/projects/list_files/bundle-bee
+
+
+Highlights of this release:
+* new Tutorial HelloBundle
+* Node-Registry will now find itself a free port
+* property org.bundlebee.weaver.instrumentedmethods is now changeable from within the runtime
+* issues resolved
+
+h2. new Tutorial HelloBundle
+
+We have a new Start Bundle. You can read about it, in our first BundleBee Tutorial: 
+"Getting started with BundleBee":http://bundle-bee.org/attachments/download/26/Getting_started_with_BundleBee.pdf
+
+h2. Node-Registry will now find itself a free ports
+
+If you want to start two instance of BundleBee on the same system (e.g. to have a better use of a two core CPU), 
+there was the problem, that the service of each BB-Instance need to be mapped on different port.
+You can configure the two port within the plugins/config.ini file. Started with this release, the distributed registry 
+is able to find itself a new, available port, if the port-number from the settings is already in use.
+
+
+h2. property org.bundlebee.weaver.instrumentedmethods is now changeable
+
+The in property org.bundlebee.weaver.instrumentedmethods you can set the Java-elements (Packages/Classes/Methodes) 
+being instrumented by the BB-Framework. You are now able to change the value of this property within your runtime.
+You can either get the value: _bbmethods get_, set a new value _bbmethods set org.bundlebee.weaver.instrumentedmethods="..."_ 
+or load a property file from an url to change the value  _bbmethods load http://example.com/config/bb.properties_.
+
+h2. issues resolved
+
+* #22 Fix Maven Build

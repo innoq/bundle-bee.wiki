@@ -1,0 +1,3 @@
+h1. Bundle-Bee Releases
+
+* Bundle-Bee 0.5.0 ([[ReleaseNotes_0_5_0|Release Notes]]) (Download ".zip":http://bundle-bee.org/attachments/download/7/org.bundlebee.assembly_0.5.0-equinox.zip "tar.gz":http://bundle-bee.org/attachments/download/8/org.bundlebee.assembly_0.5.0-equinox.tar.gz)

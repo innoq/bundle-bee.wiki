@@ -1,0 +1,12 @@
+h1. Testing
+
+Obviously, unit tests can be done using JUnit and will be run automatically, when building the project with Maven.
+
+But to actually test the bundles working with each other and exposing their respective services, integration testing is a necessity.
+
+For now we are going to use "Pax Drone":http://wiki.ops4j.org/confluence/display/ops4j/Pax+Drone 0.2.1 (to be renamed to "Pax Exam":http://wiki.ops4j.org/confluence/display/ops4j/Pax+Exam). Pax Drone allows us to write tests that can be run in a number of different OSGi frameworks, starting with a fresh configuration each time.
+
+The Pax Drone based integration tests are located in the @IntegrationTest@ module. There is another module called @TestBundle@ that contains a very simple bundle that is being deployed and called by the integration tests.
+
+Unfortunately, Pax Drone doesn't seem to be capable of deploying framework extensions to Equinox and [[Deployment_to_Equinox|use the launcher]] for, well, launching. In other words, our weaving does not work with Pax Drone.
+To do some basic testing there is another test bundle called @Pulsar@. It simply calls a method on the @TestBundle@ periodically. When launched with the @config.ini@ from the @plugins@ folder (as can be done with @buildAndRun.xml@), these calls will use BundleBee and may be remote calls.

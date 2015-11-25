@@ -1,0 +1,15 @@
+h1. Scripte
+
+BB Init & Startup Script
+
+Dient dazu einen Knoten auf den aktuellen Stand (Subversion) zu bringen und BB auf eine aktuelle (von außen verfügbare) IP zu setzen.
+
+
+UPDATE:
+
+checkt nun die Sourcen aus dem dev.innoq.com subversion aus.
+Überprüft ob alle notwendigen Tools (maven, subversion, ant) vorhanden sind und wirft ggf. apt-get an.
+IP-Adresse wird  nun auch unter Ubuntu 8.10 zuverlässig erkannt.
+
+Bisher gibt es noch kein öffentliches Subversion.
+Ansonsten wird bisher die IP gesetzt und die Weaver-Config für ein neues Bundle gesetzt.

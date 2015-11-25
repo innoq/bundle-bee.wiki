@@ -1,0 +1,13 @@
+h1. BundleBeeFunNArt
+
+!bundle-bee-logo-drft_400x300_1.jpg!
+
+!bundle_bee_green_anim_400x300.gif! 
+
+Resized with Image-Magick "Resizing animated GIFs with ImageMagick":http://wiki.flux-cms.org/display/BLOG/Resizing+animated+GIFs+with+ImageMagick
+
+basically: 
+
+  convert big.gif -coalesce coalesce.gif
+
+  convert -size 200x100 coalesce.gif -resize 200x10 small.gif

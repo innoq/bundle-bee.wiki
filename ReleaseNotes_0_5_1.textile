@@ -1,0 +1,23 @@
+h1. Bundle-Bee 0.5.1 Release Notes
+
+h2. Changes
+
+* Automatic periodic refresh of registry data
+* Added @bbrefresh@ CLI command for manual refresh
+* Join now requests registry data from multiple nodes, to make up for possible local inconsistencies
+* Added private communication address:port to node metadata
+* Internal message refactorings
+
+h2. Features
+
+Please see [[ReleaseNotes_0_5_0|Release Notes 0.5.0]]
+
+h2. Known Issues
+
+* Registry needs to be redesigned for very large grids
+
+h2. Platform
+
+Tested on OS X 10.5.6, Windows 2000
+
+Go to the download area: [http://bundle-bee.org/projects/projects/list_files/bundle-bee] 

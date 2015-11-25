@@ -1,0 +1,10 @@
+h1. Registry
+
+The Registry within the current BB-Release is just a basic implementation to make a prove of concept.
+It will be necessary to improve the Registry bundle in concerns of scallability and dynamic behaviour.
+
+One possible implementation architecture could based on the JXTA Framework.
+
+
+
+[1] http://de.wikipedia.org/wiki/JXTA

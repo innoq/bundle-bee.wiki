@@ -1,0 +1,11 @@
+h1. VirtualBoxImage
+
+Virtual-Box scheint keine Probleme mit Multicast-Nachrichten zu haben.
+Bisher nutze ich zwei Nodes (Optimus und Prime), auf welchen ich meine Tests durchführen kann.
+
+Ich werde mal sehen, ob ich diese gepackt bekomme, sodass ich sie hochladen kann.
+Ansonsten könnte man auch ein einfaches Setup-Script für ein Debian/Ubuntu erstellen.
+Alternativ dachte ich daran eine kleine Live-CD/Live-USB-Stick auf Basis von http://www.milax.org zu erstellen.
+
+Weiterhin gibt es eine Art "Baukasten": http://www.slax.org.
+Man könnte hierfür eine BundleBee-Modul erstellen und so auf einfache Art und Weise Live-CDs und USB-Sticks erstellen.
