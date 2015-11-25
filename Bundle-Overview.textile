@@ -1,0 +1,43 @@
+h1. Bundle Overview
+
+h2. Description of the separate GridBundles
+
+h3. Registry
+
+Serves as a central distributed database, which other GridBundles publish to and look up information with. E.g. a [[GridCarrier|carrier]] looks up the addresses of the available [[GridRepository|repositories]] in the registry. A [[GridRepository|repository]] publishes its public URL to the registry.
+
+[[GridRegistry|Details]]
+
+h3. Repository
+
+Offers other nodes bundles for download via HTTP.
+
+[[GridRepository|Details]]
+
+h3. Carrier
+
+Is responsible for installing a bundle and all its dependencies on a local node. Bundles are usually obtained from a [[GridRepository|bundle repository]].
+
+[[GridCarrier|Details]]
+
+h3. Manager
+
+Is in charge of managing the life-cycle of a bundle. I.e. it installs the bundle, starts it and registers it with the [[GridRegistry|grid registry]]. It also unregisters it, stops and uninstalls it.
+
+[[GridManager|Details]]
+
+h3. Weaver
+
+Is actually not a real bundle, but a fragment extension to the framework bundle (at least in the case of Equinox). Does the aspect weaving into foreign service class code.
+
+[[GridWeaver|Details]]
+
+h3. Watchdog
+
+Publishes information about the local node (e.g. available memory) to the [[GridRegistry|registry]].
+
+[[GridWatchdog|Details]]
+
+h2. Interface-Matrix
+
+tbd
