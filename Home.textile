@@ -2,10 +2,10 @@ h1. Bundle Bee Wiki
 
 h2. Releases
 
-Bundle Bee 0.5.3  ([[ReleaseNotes_0_5_3|Release Notes]])  
-Bundle Bee 0.5.2  ([[ReleaseNotes_0_5_2|Release Notes]])
-Bundle Bee 0.5.1  ([[ReleaseNotes_0_5_1|Release Notes]])
-Bundle Bee 0.5.0  ([[ReleaseNotes_0_5_0|Release Notes]])
+* Bundle Bee 0.5.3  [[Release Notes|ReleaseNotes_0_5_3]]
+* Bundle Bee 0.5.2  [[Release Notes|ReleaseNotes_0_5_2]]
+* Bundle Bee 0.5.1  [[Release Notes|ReleaseNotes_0_5_1]]
+* Bundle Bee 0.5.0  [[Release Notes|ReleaseNotes_0_5_0]]
 
 h2. Releasecandidate
 
